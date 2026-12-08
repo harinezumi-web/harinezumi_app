@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/harinezumi_app/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <!-- スマホでも画面の幅どおりに表示する。これがないと Flutter が読み込まれるまでの
+       起動画面が縮んで、HR のロゴが小さく見えてしまう（Flutter の起動画面と大きさをそろえる） -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GUアプリ風の、はりねずみの自己紹介アプリ。ブログや登壇資料を「商品」のように並べています（全品¥0）。Flutter製">
+
+  <!-- URL を LINE・Slack・X などで送ったときのプレビュー（OGP） -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="HR">
+  <meta property="og:title" content="HR｜はりねずみの自己紹介アプリ">
+  <meta property="og:description" content="GUアプリ風の、はりねずみの自己紹介アプリ。ブログや登壇資料を「商品」のように並べています（全品¥0）。Flutter製">
+  <meta property="og:url" content="https://harinezumi-web.github.io/harinezumi_app/">
+  <meta property="og:image" content="https://harinezumi-web.github.io/harinezumi_app/icons/Icon-512.png">
+  <meta name="twitter:card" content="summary">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="HR">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>HR｜はりねずみの自己紹介アプリ</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    /* Flutter の読み込み中に出す起動画面（アプリの起動画面と同じ見た目） */
+    body { margin: 0; background: #fff; }
+    #splash { position: fixed; inset: 0; background: #fff; }
+    #splash img { position: absolute; left: 50%; top: 50%; width: 80px; height: 80px; margin: -40px 0 0 -40px; }
+    #splash .spinner {
+      position: absolute; left: 50%; top: 80%; width: 22px; height: 22px; margin: -14px 0 0 -14px;
+      border: 3px solid #29A8E0; border-right-color: transparent; border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div id="splash">
+    <img src="assets/assets/logo.png" alt="HR">
+    <div class="spinner"></div>
+  </div>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
